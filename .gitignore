@@ -1,0 +1,5 @@
+# Lean build artifacts
+.lake/
+
+# macOS
+.DS_Store
